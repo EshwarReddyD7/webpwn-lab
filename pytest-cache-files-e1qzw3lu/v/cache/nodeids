@@ -1,0 +1,7 @@
+[
+  "tests/test_scanner.py::test_detect_csrf_on_post_form_without_token",
+  "tests/test_scanner.py::test_detect_idor",
+  "tests/test_scanner.py::test_detect_sqli",
+  "tests/test_scanner.py::test_detect_xss",
+  "tests/test_scanner.py::test_scope_refuses_out_of_scope"
+]
